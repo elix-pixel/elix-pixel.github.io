@@ -54,8 +54,9 @@ html.js #loader{display:flex;animation:ldsafe 0s 4.5s forwards}
 #loader.out{transform:translateY(-101%)}
 .ld-logo{font:800 clamp(40px,7vw,96px)/1 var(--disp);font-stretch:125%;letter-spacing:-.04em}
 .ld-row{display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
-.ld-row p{margin:0;color:var(--mute);max-width:28ch}
-.ld-num{font:800 clamp(72px,16vw,240px)/.8 var(--disp);font-stretch:125%;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.ld-row p{margin:0;color:var(--mute);max-width:28ch;flex:1 1 auto}
+.ld-num{flex:none;white-space:nowrap;font:800 clamp(72px,16vw,240px)/.8 var(--disp);font-stretch:125%;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+@media(max-width:600px){.ld-row{flex-direction:column;align-items:flex-start;gap:14px}.ld-num{font-size:min(30vw,150px)}}
 .ld-bar{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--org)}
 @media (prefers-reduced-motion:reduce){html.js #loader{display:none}}
 #gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;display:block}
